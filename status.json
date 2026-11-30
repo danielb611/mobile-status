@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:53:55.762605+01:00",
+  "generated_at": "2026-11-30T09:08:58.617480+01:00",
   "trading": {
     "label": "AI Trading (forex paper validation)",
     "launchd_running": false,
@@ -15,7 +15,7 @@
     "last_run_complete_line": "[2026-11-23T09:10:03+00:00] Weekly run complete for 2026-W48.",
     "log_mtime": "2026-11-23T10:10:03.363304+01:00",
     "recent_errors": [],
-    "next_scheduled": "2026-11-30T09:00:00+01:00"
+    "next_scheduled": "2026-12-07T09:00:00+01:00"
   },
   "reminders": [
     {
