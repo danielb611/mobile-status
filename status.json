@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:56:07.838068+01:00",
+  "generated_at": "2026-12-14T10:11:10.420461+01:00",
   "trading": {
     "label": "AI Trading (forex paper validation)",
     "launchd_running": false,
@@ -16,7 +16,7 @@
     "log_mtime": "2026-11-23T10:10:03.363304+01:00",
     "stalled": true,
     "recent_errors": [
-      "STALLED: no weekly Etsy run for 20 days"
+      "STALLED: no weekly Etsy run for 21 days"
     ],
     "next_scheduled": "2026-12-21T09:00:00+01:00"
   },
