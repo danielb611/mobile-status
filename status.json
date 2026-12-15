@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:04:24.793021+01:00",
+  "generated_at": "2026-12-15T12:19:27.113240+01:00",
   "trading": {
     "label": "AI Trading (forex paper validation)",
     "launchd_running": false,
@@ -10,7 +10,7 @@
   },
   "etsy": {
     "label": "Etsy auto-generation (weekly, Mon 09:00 Dublin)",
-    "launchd_running": true,
+    "launchd_running": false,
     "pid": null,
     "last_run_complete_line": "[2026-12-14T09:14:38+00:00] Weekly run complete for 2026-W51.",
     "log_mtime": "2026-12-14T10:14:38.544410+01:00",
