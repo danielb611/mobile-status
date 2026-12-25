@@ -198,7 +198,7 @@
       } else {
         tBody += `<div class="empty">No scan data yet</div>`;
       }
-      if (t.last_error_line) {
+      if (t.recent_error) {
         tBody += `<div class="row error" style="margin-top:6px">Recent error logged — check log directly</div>`;
       }
       document.getElementById("trading-body").innerHTML = tBody;
@@ -206,11 +206,11 @@
       // Etsy
       const e = data.etsy;
       document.getElementById("etsy-dot").className = "dot " + (e.launchd_running ? "on" : "off");
-      let eBody = `<div><strong>${e.launchd_running ? "Scheduled & active" : "Not loaded"}</strong></div>`;
+      let eBody = `<div><strong>${e.paused ? "Paused" : e.launchd_running ? "Scheduled & active" : "Not loaded"}</strong></div>`;
       eBody += `<div style="margin-top:6px">Last completed run: <strong>${fmtAgo(e.log_mtime)}</strong></div>`;
-      eBody += `<div style="margin-top:4px">Next scheduled: <strong>${fmtWhen(e.next_scheduled)}</strong></div>`;
-      if (e.recent_errors && e.recent_errors.length) {
-        eBody += `<div class="mono error">${e.recent_errors.join("\n")}</div>`;
+      if (!e.paused) eBody += `<div style="margin-top:4px">Next scheduled: <strong>${fmtWhen(e.next_scheduled)}</strong></div>`;
+      if (e.recent_error) {
+        eBody += `<div class="row error" style="margin-top:6px">Recent error logged — check log directly</div>`;
       }
       document.getElementById("etsy-body").innerHTML = eBody;
 
