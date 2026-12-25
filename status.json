@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:56:24.492020+01:00",
+  "generated_at": "2026-12-25T08:11:23.931929+01:00",
   "trading": {
     "label": "AI Trading (forex paper validation)",
     "launchd_running": false,
@@ -51,27 +51,6 @@
         "colour": "#1fbf8f"
       },
       {
-        "time": "10:30 am",
-        "platform": "Newsletter",
-        "account": "Hardwired Weekly",
-        "detail": null,
-        "colour": "#9b7ef0"
-      },
-      {
-        "time": "11:00 am",
-        "platform": "Pinterest",
-        "account": "Inkandrise",
-        "detail": null,
-        "colour": "#e8558f"
-      },
-      {
-        "time": "11:00 am",
-        "platform": "Pinterest",
-        "account": "Hardwired Weekly",
-        "detail": null,
-        "colour": "#3987e5"
-      },
-      {
         "time": "12:00 pm",
         "platform": "YouTube Short",
         "account": "Hardwired For More",
@@ -104,13 +83,6 @@
         "colour": "#9b7ef0"
       },
       {
-        "time": "12:00 pm",
-        "platform": "Pinterest",
-        "account": "Hardwired Weekly",
-        "detail": null,
-        "colour": "#3987e5"
-      },
-      {
         "time": "8:00 pm",
         "platform": "Etsy",
         "account": "Inkandrise",
@@ -127,15 +99,7 @@
         "colour": "#e0b400"
       }
     ],
-    "Saturday": [
-      {
-        "time": "8:00 pm",
-        "platform": "Pinterest",
-        "account": "Inkandrise",
-        "detail": null,
-        "colour": "#e8558f"
-      }
-    ],
+    "Saturday": [],
     "Sunday": [
       {
         "time": "7:00 pm",
@@ -150,20 +114,6 @@
         "account": "Daniel Bakekolo",
         "detail": null,
         "colour": "#e0b400"
-      },
-      {
-        "time": "8:00 pm",
-        "platform": "Pinterest",
-        "account": "Inkandrise",
-        "detail": null,
-        "colour": "#e8558f"
-      },
-      {
-        "time": "8:00 pm",
-        "platform": "Pinterest",
-        "account": "Hardwired Weekly",
-        "detail": null,
-        "colour": "#3987e5"
       }
     ]
   }
