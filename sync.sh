@@ -7,7 +7,7 @@ cd "$(dirname "$0")"
 
 if ! git diff --quiet status.json; then
   git add status.json
-  git commit -m "Status sync $(date -u +%Y-%m-%dT%H:%M:%SZ)" -q
+  git commit -m "Status sync $(date -u +%Y-%m-%dT%H:%M:%SZ)" -q -- status.json
   git push origin main -q
   echo "$(date): pushed update"
 else
